@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-31T14:35:00-05:00",
-  "abonados": 10000,
+  "actualizado": "2026-12-31T14:39:00-05:00",
+  "abonados": 10020,
   "aproximado": true,
   "meta": 25000,
   "oficial": {
@@ -25,21 +25,21 @@
     "ultimoDia": "2026-12-31"
   },
   "enlace": "https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572",
-  "mapaRevisado": "2026-12-31T14:35:00-05:00",
+  "mapaRevisado": "2026-12-31T14:39:00-05:00",
   "comoContamos": "Partimos del último anuncio oficial de Santa Fe (más de 10.000, el 31 de diciembre a las 2:34 p. m.) y le sumamos las sillas que se van vendiendo en el mapa de TuBoleta. Las renovaciones de abonados antiguos no se ven en el mapa porque esas sillas ya estaban apartadas, así que sumamos un estimado de renovaciones según el ritmo entre los últimos reportes oficiales. Por eso el número es aproximado. Cuando Santa Fe publica su cifra oficial, la ponemos tal cual y recalculamos. La meta la fijó el presidente Eduardo Méndez.",
   "localidades": [
-    {"id": "occ-general-norte", "tribuna": "occidental", "nombre": "Occidental General Norte", "precio": 929000, "libres": 2768, "lleno": 11},
-    {"id": "occ-general-sur", "tribuna": "occidental", "nombre": "Occidental General Sur", "precio": 929000, "libres": 1728, "lleno": 48},
-    {"id": "occ-platea-alta", "tribuna": "occidental", "nombre": "Occidental Platea Alta", "precio": 1362000, "libres": 32, "lleno": 96},
-    {"id": "occ-platea-baja", "tribuna": "occidental", "nombre": "Occidental Platea Baja", "precio": 1362000, "libres": 168, "lleno": 86},
-    {"id": "occ-pref-norte", "tribuna": "occidental", "nombre": "Occidental Preferencial Norte", "precio": 1362000, "libres": 38, "lleno": 94},
+    {"id": "occ-general-norte", "tribuna": "occidental", "nombre": "Occidental General Norte", "precio": 929000, "libres": 2765, "lleno": 11},
+    {"id": "occ-general-sur", "tribuna": "occidental", "nombre": "Occidental General Sur", "precio": 929000, "libres": 1723, "lleno": 48},
+    {"id": "occ-platea-alta", "tribuna": "occidental", "nombre": "Occidental Platea Alta", "precio": 1362000, "libres": 33, "lleno": 96},
+    {"id": "occ-platea-baja", "tribuna": "occidental", "nombre": "Occidental Platea Baja", "precio": 1362000, "libres": 167, "lleno": 86},
+    {"id": "occ-pref-norte", "tribuna": "occidental", "nombre": "Occidental Preferencial Norte", "precio": 1362000, "libres": 39, "lleno": 94},
     {"id": "occ-pref-sur", "tribuna": "occidental", "nombre": "Occidental Preferencial Sur", "precio": 1362000, "libres": 0, "lleno": 100},
-    {"id": "ori-general-norte", "tribuna": "oriental", "nombre": "Oriental General Norte", "precio": 586000, "libres": 5685, "lleno": 16},
-    {"id": "ori-general-sur", "tribuna": "oriental", "nombre": "Oriental General Sur", "precio": 586000, "libres": 2017, "lleno": 69},
+    {"id": "ori-general-norte", "tribuna": "oriental", "nombre": "Oriental General Norte", "precio": 586000, "libres": 5683, "lleno": 16},
+    {"id": "ori-general-sur", "tribuna": "oriental", "nombre": "Oriental General Sur", "precio": 586000, "libres": 2014, "lleno": 69},
     {"id": "ori-pref-central", "tribuna": "oriental", "nombre": "Oriental Preferencial Central", "precio": 775000, "libres": 0, "lleno": 100},
     {"id": "ori-pref-norte", "tribuna": "oriental", "nombre": "Oriental Preferencial Norte", "precio": 775000, "libres": 1368, "lleno": 20},
-    {"id": "ori-pref-sur", "tribuna": "oriental", "nombre": "Oriental Preferencial Sur", "precio": 775000, "libres": 1185, "lleno": 38},
-    {"id": "ori-platea", "tribuna": "oriental", "nombre": "Oriental Platea", "precio": 775000, "libres": 857, "lleno": 42},
-    {"id": "sur-alta", "tribuna": "sur", "nombre": "Sur Alta", "precio": 550000, "libres": 1025, "lleno": 72}
+    {"id": "ori-pref-sur", "tribuna": "oriental", "nombre": "Oriental Preferencial Sur", "precio": 775000, "libres": 1184, "lleno": 38},
+    {"id": "ori-platea", "tribuna": "oriental", "nombre": "Oriental Platea", "precio": 775000, "libres": 856, "lleno": 42},
+    {"id": "sur-alta", "tribuna": "sur", "nombre": "Sur Alta", "precio": 550000, "libres": 1023, "lleno": 72}
   ]
 }
