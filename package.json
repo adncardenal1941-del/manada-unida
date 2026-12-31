@@ -1,0 +1,10 @@
+{
+  "name": "manada-unida",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "generar": "node scripts/generar.mjs",
+    "revisar": "node scripts/generar.mjs --revisar"
+  }
+}

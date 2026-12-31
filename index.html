@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https://i.ytimg.com https://manadaunida.goatcounter.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; script-src 'self'; form-action 'none'; base-uri 'none'; connect-src 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: https://i.ytimg.com https://manadaunida.goatcounter.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; frame-src https://www.youtube-nocookie.com https://www.youtube.com; script-src 'self'; form-action 'none'; base-uri 'none'; media-src 'self'; connect-src 'self' https://manadaunida.goatcounter.com; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Meta de la hinchada: 25.000 abonados para el 2027-I. Mira cuántos vamos y abónate en TuBoleta, el canal oficial.">
@@ -17,305 +17,166 @@
 <meta name="twitter:title" content="Manada Unida · Vamos por 25.000 abonados">
 <meta name="twitter:description" content="Santa Fe se está esforzando. Ahora nos toca a nosotros. Mira el conteo y abónate en TuBoleta.">
 <meta name="twitter:image" content="https://adncardenal1941-del.github.io/manada-unida/img/compartir.jpg">
-<title>Manada Unida · Abonos Santa Fe 2027-1</title>
+<title>Manada Unida · Abonos Santa Fe 2027-I</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;0,7..72,700;1,7..72,400;1,7..72,600&family=Fraunces:ital,opsz,wght@1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
-<style>
-:root{
-  --red:#b5122b;
-  --red-deep:#7c0c1e;
-  --ink:#241614;
-  --paper:#f3eadc;
-  --paper2:#e9dcc8;
-  --cream:#fbf6ee;
-  --gold:#e2b15a;
-  --muted:#5e4a42;
-}
-*{box-sizing:border-box}
-html,body{margin:0;padding:0}
-body{font-family:Literata,Georgia,serif;background:var(--paper);color:var(--ink);font-size:18px;line-height:1.55}
-a{color:inherit}
-img{max-width:100%;display:block}
-.wrap{width:min(1180px,calc(100% - 48px));margin:0 auto}
-.top{background:#3a1216;color:#f6e7d4;font-family:"Familjen Grotesk",sans-serif;font-size:15px;font-weight:500}
-.top .wrap{display:flex;justify-content:space-between;gap:16px;padding:9px 0}
-.nav{background:var(--red);color:#fff}
-.nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:76px;gap:20px}
-.brand{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:28px;letter-spacing:-.02em;line-height:1}
-.brand em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;color:#ffe1b0}
-.links{display:flex;gap:22px;font-family:"Familjen Grotesk",sans-serif;font-weight:600;font-size:16px}
-.links a{text-decoration:none}
-.navbtn{background:#fff7ea;color:var(--red-deep);text-decoration:none;font-family:"Familjen Grotesk",sans-serif;font-weight:700;padding:10px 16px;border-radius:2px}
-.hero{background:var(--red);color:#fff;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:48px 0 56px}
-.kicker{font-family:"Familjen Grotesk",sans-serif;font-weight:600;font-size:16px;letter-spacing:.01em;color:#ffe1b0;margin:0 0 12px}
-h1{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:clamp(48px,6.2vw,84px);line-height:.95;letter-spacing:-.035em;margin:0 0 18px}
-h1 em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;letter-spacing:-.02em;color:#ffe1b0}
-.lead{font-size:20px;line-height:1.5;max-width:36em;margin:0 0 26px;color:#fff6ee}
-.cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.btn{display:inline-flex;align-items:center;justify-content:center;background:#fff7ea;color:var(--red-deep);text-decoration:none;font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:22px;padding:13px 26px;border-radius:2px;box-shadow:5px 5px 0 #5c0a18}
-.btn.ghost{background:transparent;color:#fff;border:2px solid #fff;box-shadow:none;font-size:18px;padding:12px 18px}
-.hero-photo{position:relative;margin:0}
-.hero-photo img{width:100%;height:460px;object-fit:cover;object-position:center 42%;border:6px solid #fff7ea}
-.hero-photo figcaption,.credit{font-family:"Familjen Grotesk",sans-serif;font-size:12px;line-height:1.35;color:#f3d7c8;margin-top:8px}
-.hero-photo figcaption a,.credit a{color:inherit}
-.score{background:#2a1214;color:#fff;padding:22px 22px 18px;margin-top:22px;border-left:6px solid var(--gold)}
-.score small{display:block;font-family:"Familjen Grotesk",sans-serif;font-weight:600;color:#ffe1b0;font-size:15px}
-.score strong{display:block;font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:72px;line-height:.95;letter-spacing:-.04em;margin:4px 0 2px}
-.score p{margin:0;font-family:"Familjen Grotesk",sans-serif;font-weight:500}
-.band{background:#2a1214;color:#f6e7d4}
-.band .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
-.band div{padding:20px 16px;border-right:1px solid #5a3034;font-family:"Familjen Grotesk",sans-serif;font-weight:500;font-size:16px}
-.band div:last-child{border-right:0}
-.band b{display:block;font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:600;font-size:32px;color:var(--gold);line-height:1}
-section{padding:68px 0}
-h2{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:clamp(34px,4vw,52px);line-height:1.02;letter-spacing:-.03em;margin:0 0 12px}
-h2 em{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500}
-.sub{margin:0 0 28px;font-size:19px;color:#3d2c28;max-width:46em}
-.gallery{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:auto auto;gap:14px}
-.shot{margin:0;background:#2a1214;color:#f6e7d4;position:relative}
-.shot img{width:100%;height:100%;object-fit:cover}
-.shot.big{grid-row:span 2}
-.shot.big img{height:560px}
-.shot.side img{height:250px}
-.shot figcaption{padding:8px 10px 10px;font-family:"Familjen Grotesk",sans-serif;font-size:13px;line-height:1.35}
-.shot figcaption b{display:block;font-weight:600;font-size:15px;color:#fff}
-.shot figcaption a{color:#f0d2c4}
-.row3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
-.row3 .shot img{height:230px;object-fit:cover}
-.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.video{background:#2a1214;color:#fff;display:flex;flex-direction:column}
-.poster{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;background:#111}
-.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
-.poster iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:68px;border-radius:50%;background:rgba(181,18,43,.92);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 6px rgba(255,247,234,.85);pointer-events:none;z-index:2}
-.play:before{content:"";border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff;margin-left:4px}
-.poster .hit{position:absolute;inset:0;z-index:3}
-.vbody{padding:14px 14px 16px}
-.vbody h3{font-family:"Familjen Grotesk",sans-serif;font-size:22px;line-height:1.15;margin:0 0 6px;font-weight:700}
-.vbody p{margin:0;font-size:16px;color:#f3e2d4}
-.vbody .ch{font-family:"Familjen Grotesk",sans-serif;font-size:13px;color:#e2b15a;margin-top:8px}
-.sign{background:#fbf6ee}
-.sign-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.player{background:#fff;border-top:6px solid var(--red);padding:20px 18px 18px;min-height:210px}
-.player .tagp{font-family:"Familjen Grotesk",sans-serif;font-weight:600;color:var(--red);font-size:14px}
-.player h3{font-family:"Familjen Grotesk",sans-serif;font-size:28px;line-height:1.05;margin:8px 0 10px;letter-spacing:-.02em}
-.player dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:16px}
-.player dt{font-family:"Familjen Grotesk",sans-serif;font-weight:600;color:var(--muted)}
-.player dd{margin:0}
-.love{margin:26px 0 0;background:var(--red);color:#fff;padding:26px 28px}
-.love p{margin:0;font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(26px,3vw,38px);line-height:1.2}
-.love span{display:block;margin-top:10px;font-family:Literata,Georgia,serif;font-style:normal;font-size:18px;line-height:1.45;color:#ffe9dc}
-.zones{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.zone{background:#fff;border:1.5px solid #2a1a18;padding:16px 16px 14px;position:relative;min-height:200px;display:flex;flex-direction:column}
-.zone.ultimas{border-color:var(--red);box-shadow:inset 0 0 0 3px var(--red)}
-.zone.agotado{background:#e6ddd2;color:#5c524c}
-.zname{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:24px;line-height:1.05;margin:0 0 6px;letter-spacing:-.02em}
-.zone.ultimas .zname,.zone.agotado .zname{padding-right:120px}
-.tag{position:absolute;top:12px;right:12px;background:var(--red);color:#fff;font-family:"Familjen Grotesk",sans-serif;font-size:13px;font-weight:700;padding:3px 8px}
-.tag.out{background:#4a433f}
-.price{font-family:"Familjen Grotesk",sans-serif;font-weight:600;margin:0 0 12px}
-.count{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:40px;line-height:1;margin:auto 0 8px;letter-spacing:-.03em}
-.count span{font-family:Literata,Georgia,serif;font-size:16px;font-weight:600;margin-left:6px}
-.bar{height:10px;background:#eadfdd;margin:0 0 14px}
-.bar i{display:block;height:100%;background:var(--red)}
-.zone.agotado .bar i{background:#8a847f}
-.zlink{align-self:flex-start;background:var(--red);color:#fff;text-decoration:none;font-family:"Familjen Grotesk",sans-serif;font-weight:700;padding:8px 13px;font-size:15px}
-.zone.agotado .zlink{background:#5c5652}
-.note{margin:18px 0 0;font-size:15px;color:#4e3d38}
-.hist{background:var(--red);color:#fff}
-.hist h2{color:#fff}
-.hist .sub{color:#ffe4d6}
-.miles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.mile{background:#fff7ea;color:var(--ink);padding:20px 16px 18px;min-height:210px}
-.mile b{display:block;font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:600;font-size:46px;color:var(--red);line-height:.95}
-.mile h3{margin:10px 0 8px;font-family:"Familjen Grotesk",sans-serif;font-size:22px}
-.mile p{margin:0;line-height:1.4}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.step{background:#2a1214;color:#fff;padding:24px 20px;min-height:200px}
-.step em{font-style:italic;font-family:Fraunces,Georgia,serif;font-size:42px;color:var(--gold);line-height:1}
-.step h3{margin:10px 0 8px;font-family:"Familjen Grotesk",sans-serif;font-size:24px}
-.step p{margin:0;line-height:1.45;color:#f6e7d4}
-.step a{color:#fff}
-.credits{background:#efe4d4;padding:36px 0 28px}
-.credits h2{font-size:28px}
-.credits ol{margin:0;padding-left:20px;font-size:14px;line-height:1.45;color:#3d2c28}
-.credits li{margin:0 0 6px}
-footer{background:#2a1214;color:#fff;padding:34px 0 0}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;align-items:center}
-footer p{margin:0;font-family:"Familjen Grotesk",sans-serif;font-weight:600}
-@media (max-width:900px){
-  .links{display:none}
-  .hero .wrap,.gallery,.row3,.videos,.sign-grid,.zones,.miles,.steps,.band .wrap{grid-template-columns:1fr}
-  .hero .wrap{padding:32px 0 36px}
-  .hero-photo img{height:280px}
-  .shot.big{grid-row:auto}
-  .shot.big img,.shot.side img,.row3 .shot img{height:230px}
-  h1{font-size:52px}
-  .score strong{font-size:64px}
-  .band div{border-right:0;border-bottom:1px solid #5a3034}
-  footer .wrap{flex-direction:column;align-items:flex-start}
-  .wrap{width:min(1180px,calc(100% - 32px))}
-  .top .wrap{flex-direction:column;gap:2px}
-  .zone.ultimas .zname,.zone.agotado .zname{padding-right:88px}
-}
-
-.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 18px}
-.chip{font-family:"Familjen Grotesk",sans-serif;font-weight:600;font-size:15px;border:1.5px solid var(--ink);background:#fff;color:var(--ink);padding:8px 14px;cursor:pointer}
-.chip.on{background:var(--ink);color:#fff}
-.filters .sep{flex:1}
-.zone.hide{display:none}
-html{scroll-behavior:smooth}
-section[id]{scroll-margin-top:90px}
-.nav{position:sticky;top:0;z-index:20}
-.mbar{display:none}
-@media (max-width:900px){
-  .nav .links{display:none}
-  .filters .sep{display:none}
-  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--ink);color:#fff;align-items:center;justify-content:space-between;padding:12px 16px;font-family:"Familjen Grotesk",sans-serif;font-weight:600;box-shadow:0 -4px 14px rgba(0,0,0,.25)}
-  .mbar a{background:var(--red);color:#fff;text-decoration:none;padding:10px 18px}
-  body{padding-bottom:70px}
-}
-
-.goal{height:14px;background:rgba(255,255,255,.15);margin:14px 0 6px}
-.goal i{display:block;height:100%;background:var(--gold)}
-.goal-legend{display:flex;justify-content:space-between;font-size:14px}
-.tag.ok{background:#1f6b3a;color:#fff}
-.zone.libre .zname{padding-right:100px}
-.zone .zlink{margin-top:auto}
-.zone{min-height:150px}
-
-.aviso-seguro{display:flex;gap:16px;align-items:flex-start;background:#fbf6ee;color:var(--ink);border:1px solid #d8c7ae;border-left:5px solid #b98b3e;padding:18px 20px;margin:0 0 26px}
-.aviso-seguro svg{flex:none;width:28px;height:28px;margin-top:2px;color:#7a5420}
-.aviso-seguro .aviso-titulo{font-family:"Familjen Grotesk",sans-serif;font-weight:700;font-size:21px;line-height:1.2;margin:0 0 4px}
-.aviso-seguro .aviso-texto{font-family:Literata,Georgia,serif;font-weight:400;font-size:17px;line-height:1.5;margin:0}
-footer .wrap.footer-aviso{display:block;padding:24px 0 34px}
-.footer-aviso > div{border-top:1px solid #5a3034;padding-top:20px}
-.footer-aviso .aviso-titulo{color:var(--gold);font-size:18px}
-.footer-aviso .aviso-texto{color:#f6e7d4;font-size:16px;max-width:60em}
-@media (max-width:900px){
- .aviso-seguro{padding:15px 14px;gap:11px}
- .aviso-seguro svg{width:23px;height:23px}
- .aviso-seguro .aviso-titulo{font-size:19px}
- .aviso-seguro .aviso-texto{font-size:16px}
- footer{padding-bottom:0}
-}
-
-.proxima{margin-top:16px;border-top:1px solid #5a3034;padding-top:14px}
-.proxima-titulo{font-family:"Familjen Grotesk",sans-serif;color:#ffe1b0;font-size:16px}
-.score .proxima-tiempo{font-family:"Familjen Grotesk",sans-serif;font-size:34px;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums;letter-spacing:.01em}
-.score .proxima-detalle{font-size:14px;line-height:1.4;color:#f6e7d4;font-weight:400;margin-top:2px}
-.score .ultima{margin-top:12px;font-size:14px;color:#fff}
-.mbar-info{display:flex;flex-direction:column;gap:2px;min-width:0;line-height:1.25}
-.mbar-cuenta{font-size:13px;font-weight:400;color:#ffe1b0;font-variant-numeric:tabular-nums}
-.mbar-cuenta b{font-weight:600}
-@media (max-width:360px){
- .mbar{gap:8px;padding:10px}
- .mbar-info>span:first-child{font-size:13px}
- .mbar a{padding:9px 12px}
-}
-
-.brand{display:flex;align-items:center;gap:10px;white-space:nowrap}
-.brand-escudo{flex:none;width:30px;height:38px;object-fit:contain}
-.creador-hero{margin:22px 0 -6px;font-family:Fraunces,Georgia,serif;font-style:italic;font-size:18px;color:#fff7ea}
-.creador-hero a{color:#ffe1b0;font-weight:600;text-underline-offset:3px}
-.footer-id{display:flex;align-items:center;gap:16px}
-.footer-id img{flex:none;width:58px;height:74px;object-fit:contain}
-footer .footer-id .creador{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:500;font-size:23px;margin:0 0 5px;color:#fff7ea}
-.footer-id .creador a{color:var(--gold);text-underline-offset:3px}
-@media (max-width:900px){
- .nav .wrap{gap:10px}
- .brand{font-size:23px;gap:7px}
- .brand-escudo{width:27px;height:34px}
-}
-@media (max-width:360px){
- .brand{font-size:19px;gap:5px}
- .navbtn{padding:9px 10px}
-}
-.disp{margin:22px 0 26px}.disp-t{font-family:"Familjen Grotesk",sans-serif;font-size:26px;margin:0 0 4px}.disp-sub{color:var(--muted);font-size:15px;margin:0 0 14px}
-.dgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.dtrib{background:var(--cream);border-radius:14px;padding:16px;border-top:6px solid var(--red)}
-.dtrib h3{font-family:"Familjen Grotesk",sans-serif;margin:0 0 10px;font-size:21px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}.dtrib h3 em{font-style:normal;font-size:13px;color:var(--muted);font-weight:500}
-.drow{display:grid;grid-template-columns:1fr auto;gap:2px 8px;padding:9px 0;border-bottom:1px solid #eadfcd;font-size:14px}.dn{font-weight:700;font-family:"Familjen Grotesk",sans-serif}.dn span{display:block;font-weight:400;color:var(--muted);font-size:12px}
-.dq{text-align:right;font-family:"Familjen Grotesk",sans-serif}.dq b{font-size:20px;color:var(--red-deep)}.dbar{grid-column:1/-1;height:8px;background:#e6d9c4;border-radius:5px;overflow:hidden}.dbar i{display:block;height:100%;background:var(--gold)}
-.pocas .dbar i,.agotado .dbar i{background:var(--red)}.dpct{grid-column:1/-1;font-size:11px;color:var(--muted)}.agotado .dq{color:var(--red);font-weight:700}
-@media (max-width:900px){.dgrid{grid-template-columns:1fr}}
-</style>
+<link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-<div class="top"><div class="wrap"><span>Sitio hecho por hinchas. No es la página oficial de Independiente Santa Fe.</span><span>Abonos 2027-1</span></div></div>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div class="top"><div class="wrap"><span>Hecho por hinchas</span><span class="top-temporada">Abonos 2027-I</span></div></div>
 <header class="nav"><div class="wrap">
-  <div class="brand"><img class="brand-escudo" src="img/escudo-santa-fe.svg" width="30" height="38" alt="Escudo de Independiente Santa Fe"><span class="brand-nombre">Manada <em>Unida</em></span></div>
-  <nav class="links"><a href="#contador-zonas">Abonos</a><a href="#como">Cómo abonarse</a><a href="#fichajes">Fichajes</a><a href="#tribuna">Fotos</a><a href="#videos">Videos</a><a href="#historia">Historia</a></nav>
-  <a class="navbtn" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a>
+  <div class="brand"><img src="img/escudo-santa-fe.svg" width="30" height="38" alt="Escudo de Independiente Santa Fe"><span>Manada <em>Unida</em></span></div>
+  <nav class="links" id="menu" popover aria-label="Secciones">
+    <button class="menu-cerrar" type="button" popovertarget="menu" popovertargetaction="hide" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <a href="#localidades">Abonos</a><a href="#como">Cómo abonarse</a><a href="#fichajes">Fichajes</a><a href="#tribuna">Fotos</a><a href="#videos">Videos</a><a href="#historia">Historia</a>
+  </nav>
+  <a class="navbtn" data-cta="cabecera" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a>
+  <button class="menu-abrir" type="button" popovertarget="menu" aria-label="Menú"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
 </div></header>
 
-<section class="hero"><div class="wrap">
-  <div>
-    <p class="kicker">Estadio El Campín · Bogotá · Abonos 2027-1</p>
+<main id="contenido" tabindex="-1">
+<section class="hero">
+  <div class="hero-top">
+  <div class="wrap"><div class="hero-datos">
     <h1>La tribuna<br><em>es nuestra</em></h1>
-    <p class="lead">Aquí se viene con el papá, con la mamá y con los niños que aprenden el himno de memoria. Con frío o con lluvia, nos vemos en El Campín. El León llega campeón, con once estrellas, y ese rugido se arma entre todos.</p>
-    <div class="cta">
-      <a class="btn" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a>
-      <a class="btn ghost" href="#contador-zonas">Ver localidades y precios</a>
+    <div class="score">
+      <!-- No cambies cifras aquí: edita datos.json y ejecuta "npm run generar". Pasos en AGENTS.md. -->
+      <div class="score-cifras" data-vista="conteo"><!--DATOS:conteo--><p class="score-meta">Meta de la hinchada: 25.000 abonados</p>
+<p class="score-aprox">Aproximadamente</p>
+<p class="score-total">8.353</p>
+<p>abonados · 33% de la meta</p>
+<div class="goal"><i style="width:33.41%"></i></div>
+<p class="goal-legend"><span>Faltan 16.647</span><span>Actualizado: 31 dic, 10:55 a. m.</span></p><!--/DATOS:conteo--></div>
+      <p class="score-proximo" data-proximo hidden></p>
     </div>
-    <p class="creador-hero">Hecho con amor por <a href="https://x.com/ADNCardenal" target="_blank" rel="noopener noreferrer">@ADNCardenal</a></p>
-    <aside class="score" id="contador" data-ultima-actualizacion="2026-12-31T10:55:00-05:00">
-      <small>Meta de la hinchada: 25.000 abonados</small>
-      <p class="aprox" style="margin:8px 0 0;font-size:18px;font-weight:600;color:#ffe1b0">Aproximadamente</p>
-      <strong>8.353</strong>
-      <p>abonados · 33% de la meta</p>
-      <div class="goal"><i style="width:33.41%"></i></div>
-      <p class="goal-legend"><span>Faltan 16.647</span><span>25.000</span></p>
-      <div class="proxima">
-        <p class="proxima-titulo">Próxima actualización</p>
-        <p class="proxima-tiempo"><span data-cuenta>00:00:00</span></p>
-        <p class="proxima-detalle"><span data-cuando>Todos los días a las 8:00, 11:00, 14:00, 17:00, 20:00 y 23:00, hora de Bogotá.</span></p>
-        <p class="proxima-detalle">A veces tardamos unos minuticos en subir la cifra. ¡Gracias por la paciencia!</p>
-      </div>
-      <p class="ultima" id="ultima-actualizacion">Última actualización: 31 dic, 10:55 a. m.</p>
-      <p style="margin-top:6px;font-size:14px;opacity:.85"><span style="font-weight:700">¿Cómo contamos?</span> Partimos de la última cifra oficial de Santa Fe (7.441, el 30 de diciembre en la mañana) y le sumamos las sillas que se van vendiendo en el mapa de TuBoleta. Para las horas en que no pudimos revisar el mapa, sumamos un estimado según el ritmo de ventas. Por eso el número es aproximado. Cuando Santa Fe publica su cifra oficial, la ponemos tal cual. La meta la fijó el presidente Eduardo Méndez.</p>
-    </aside>
+    <p class="oferta" data-vista="oferta"><!--DATOS:oferta--><strong>Desde $550.000</strong>
+<span>Precios de Etapa I hasta el 31 de diciembre</span><!--/DATOS:oferta--></p>
+    <div class="cta">
+      <a class="btn" data-cta="portada" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a>
+      <a class="btn ghost" href="#localidades">Ver localidades<span class="solo-ancho">&nbsp;y precios</span></a>
+    </div>
+    <p class="cta-nota">Solo te abonas en TuBoleta, el canal oficial.</p>
+  </div></div>
+  <div class="hero-video">
+    <video data-portada muted loop playsinline preload="none" width="1920" height="1080" poster="img/portada-video.jpg" aria-label="Hinchas de Santa Fe agitan banderas rojas y blancas entre el humo, junto a un telón con el nombre del equipo">
+      <source src="video/portada-movil.mp4" type="video/mp4" media="(max-width: 600px)">
+      <source src="video/portada-1080.mp4" type="video/mp4">
+    </video>
+    <button type="button" data-portada-boton hidden>Pausar video</button>
   </div>
-  <figure class="hero-photo">
-    <img src="img/tifo-guardia-corazon.jpg" alt="Tifo de la Guardia Albi-Roja Sur en El Campín: la guardia que te lleva en el alma y el corazón">
-    <figcaption>Tifo de la Guardia Albi-Roja Sur, El Campín. Foto: Santiagoito, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>.</figcaption>
-  </figure>
-</div></section>
+  </div>
+  <div class="wrap"><div class="hero-relato">
+    <div>
+      <p class="kicker">Estadio El Campín · Bogotá · Abonos 2027-I</p>
+      <p class="lead">Aquí se viene con el papá, con la mamá y con los niños que aprenden el himno de memoria. Con frío o con lluvia, nos vemos en El Campín. El León llega campeón, con once estrellas, y ese rugido se arma entre todos.</p>
+      <p class="creador-hero">Hecho con amor por <a href="https://x.com/ADNCardenal" target="_blank" rel="noopener noreferrer">@ADNCardenal</a></p>
+    </div>
+    <div class="explicacion"><h2>¿Cómo contamos?</h2><div data-vista="explicacion"><!--DATOS:explicacion--><p>Partimos de la última cifra oficial de Santa Fe (7.441, el 30 de diciembre en la mañana) y le sumamos las sillas que se van vendiendo en el mapa de TuBoleta. Para las horas en que no pudimos revisar el mapa, sumamos un estimado según el ritmo de ventas. Por eso el número es aproximado. Cuando Santa Fe publica su cifra oficial, la ponemos tal cual. La meta la fijó el presidente Eduardo Méndez.</p>
+<p>Contamos todos los días a las 8:00, 11:00, 14:00, 17:00, 20:00 y 23:00, hora de Bogotá. A veces tardamos unos minuticos en subir la cifra. ¡Gracias por la paciencia!</p><!--/DATOS:explicacion--></div></div>
+  </div></div>
+</section>
 
-<section id="contador-zonas"><div class="wrap">
+<section id="localidades"><div class="wrap">
   <h2>Elige tu <em>localidad</em></h2>
-  <p class="sub">Precios para abonados nuevos en TuBoleta. Los precios especiales de la Etapa I van hasta el 31 de diciembre.</p>
+  <p class="sub" data-vista="precios"><!--DATOS:precios-->Precios para abonados nuevos en TuBoleta. Los precios especiales de la Etapa I van hasta el 31 de diciembre.<!--/DATOS:precios--></p>
   <aside class="aviso-seguro" id="aviso-seguridad" aria-label="Antes de abonarte"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.4 8-8 9-4.6-1-8-4-8-9V6l8-3z"/><path d="M8.5 12l2.4 2.4 4.6-4.8"/></svg><div><p class="aviso-titulo">Nos cuidamos entre hinchas</p><p class="aviso-texto"><strong>Solo te abonas en TuBoleta, el canal oficial de Santa Fe.</strong> Aquí nunca te vamos a pedir pagos, transferencias ni datos por WhatsApp. Si alguien te manda otro link, desconfía.</p></div></aside>
-  <!--DISP-START--><div class="disp" id="donde"><h3 class="disp-t">¿Dónde queda puesto?</h3><p class="disp-sub">Sillas libres para abonos nuevos por tribuna · Disponibilidad a las 10:55 a. m. · Sin tribuna Norte (no está habilitada)</p><div class="dgrid"><div class="dtrib"><h3>Occidental<em>4.820 sillas libres</em></h3><div class="drow"><div class="dn">General Norte<span>$929.000</span></div><div class="dq">Quedan <b>2.782</b></div><div class="dbar"><i style="width:10%"></i></div><div class="dpct">10% lleno</div></div><div class="drow"><div class="dn">General Sur<span>$929.000</span></div><div class="dq">Quedan <b>1.773</b></div><div class="dbar"><i style="width:46%"></i></div><div class="dpct">46% lleno</div></div><div class="drow pocas"><div class="dn">Platea Alta<span>$1.362.000</span></div><div class="dq">Quedan <b>45</b></div><div class="dbar"><i style="width:94%"></i></div><div class="dpct">94% lleno</div></div><div class="drow"><div class="dn">Platea Baja<span>$1.362.000</span></div><div class="dq">Quedan <b>181</b></div><div class="dbar"><i style="width:85%"></i></div><div class="dpct">85% lleno</div></div><div class="drow pocas"><div class="dn">Pref Norte<span>$1.362.000</span></div><div class="dq">Quedan <b>39</b></div><div class="dbar"><i style="width:94%"></i></div><div class="dpct">94% lleno</div></div><div class="drow agotado"><div class="dn">Pref Sur<span>$1.362.000</span></div><div class="dq">Agotado</div><div class="dbar"><i style="width:100%"></i></div><div class="dpct">100% lleno</div></div></div><div class="dtrib"><h3>Oriental<em>11.426 sillas libres</em></h3><div class="drow"><div class="dn">General Norte<span>$586.000</span></div><div class="dq">Quedan <b>5.739</b></div><div class="dbar"><i style="width:15%"></i></div><div class="dpct">15% lleno</div></div><div class="drow"><div class="dn">General Sur<span>$586.000</span></div><div class="dq">Quedan <b>2.216</b></div><div class="dbar"><i style="width:66%"></i></div><div class="dpct">66% lleno</div></div><div class="drow agotado"><div class="dn">Pref Central<span>$775.000</span></div><div class="dq">Agotado</div><div class="dbar"><i style="width:100%"></i></div><div class="dpct">100% lleno</div></div><div class="drow"><div class="dn">Pref Norte<span>$775.000</span></div><div class="dq">Quedan <b>1.391</b></div><div class="dbar"><i style="width:19%"></i></div><div class="dpct">19% lleno</div></div><div class="drow"><div class="dn">Pref Sur<span>$775.000</span></div><div class="dq">Quedan <b>1.191</b></div><div class="dbar"><i style="width:38%"></i></div><div class="dpct">38% lleno</div></div><div class="drow"><div class="dn">Platea<span>$775.000</span></div><div class="dq">Quedan <b>889</b></div><div class="dbar"><i style="width:40%"></i></div><div class="dpct">40% lleno</div></div></div><div class="dtrib"><h3>Sur<em>1.077 sillas libres</em></h3><div class="drow"><div class="dn">Sur Alta<span>$550.000</span></div><div class="dq">Quedan <b>1.077</b></div><div class="dbar"><i style="width:70%"></i></div><div class="dpct">70% lleno</div></div></div></div></div><!--DISP-END-->
-  <div class="filters" role="group" aria-label="Filtrar localidades">
-    <button class="chip on" data-f="all">Todas</button><button class="chip" data-f="oriental">Oriental</button><button class="chip" data-f="occidental">Occidental</button><button class="chip" data-f="sur">Sur</button>
-    <span class="sep"></span><button class="chip" data-sort="price">Más económicas primero</button>
+  <div class="filters" role="group" aria-label="Filtrar localidades" hidden>
+    <button class="chip" type="button" data-tribuna="todas" aria-pressed="true">Todas</button><button class="chip" type="button" data-tribuna="occidental" aria-pressed="false">Occidental</button><button class="chip" type="button" data-tribuna="oriental" aria-pressed="false">Oriental</button><button class="chip" type="button" data-tribuna="sur" aria-pressed="false">Sur</button>
+    <button class="chip chip-orden" type="button" data-orden aria-pressed="false">Más económicas primero</button>
   </div>
-  <div class="zones">
-    <article data-side="oriental" class="zone libre" data-price="586000"><span class="tag ok">Disponible</span><h3 class="zname">Ori General Norte</h3><p class="price">$586.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></article>
-    <article data-side="occidental" class="zone libre" data-price="929000"><span class="tag ok">Disponible</span><h3 class="zname">Occ General Norte</h3><p class="price">$929.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></article>
-    <article data-side="oriental" class="zone libre" data-price="586000"><span class="tag ok">Disponible</span><h3 class="zname">Ori General Sur</h3><p class="price">$586.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></article>
-    <article data-side="occidental" class="zone libre" data-price="929000"><span class="tag ok">Disponible</span><h3 class="zname">Occ General Sur</h3><p class="price">$929.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></article>
-    <article data-side="oriental" class="zone libre" data-price="775000"><span class="tag ok">Disponible</span><h3 class="zname">Ori Pref Norte</h3><p class="price">$775.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></article>
-    <article data-side="oriental" class="zone libre" data-price="775000"><span class="tag ok">Disponible</span><h3 class="zname">Ori Pref Sur</h3><p class="price">$775.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></article>
-    <article data-side="sur" class="zone libre" data-price="550000"><span class="tag ok">Disponible</span><h3 class="zname">Sur Alta</h3><p class="price">$550.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></article>
-    <article data-side="oriental" class="zone libre" data-price="775000"><span class="tag ok">Disponible</span><h3 class="zname">Oriental Platea</h3><p class="price">$775.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></article>
-    <article data-side="occidental" class="zone ultimas" data-price="1362000"><span class="tag">Últimos cupos</span><h3 class="zname">Occ Platea Baja/Alta</h3><p class="price">$1.362.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></article>
-    <article data-side="occidental" class="zone ultimas" data-price="1362000"><span class="tag">Últimos cupos</span><h3 class="zname">Occ Pref Norte</h3><p class="price">$1.362.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></article>
-    <article data-side="occidental" class="zone agotado" data-price="1362000"><span class="tag out">Agotado</span><h3 class="zname">Occ Pref Sur</h3><p class="price">$1.362.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Ver mapa</a></article>
-    <article data-side="oriental" class="zone agotado" data-price="775000"><span class="tag out">Agotado</span><h3 class="zname">Ori Pref Central</h3><p class="price">$775.000</p><a class="zlink" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Ver mapa</a></article>
-  </div>
-  <p class="note">Disponibilidad según el mapa de TuBoleta, revisado el 31 dic 2026 a las 10:55 a. m.</p>
+  <p class="resultado" id="resultado" role="status"></p>
+  <p class="note">Todos los botones abren el mapa de TuBoleta. Allí escoges la localidad y la silla.</p>
+  <div class="lista" data-vista="localidades"><!--DATOS:localidades--><h3>Occidental <small>4.820 sillas libres</small></h3><ul class="locs"><li class="loc disponible">
+<div class="loc-nombre">Occidental General Norte</div>
+<div class="loc-precio">$929.000</div>
+<div class="loc-libres">Quedan <b>2.782</b></div>
+<div class="loc-ocupacion"><div class="loc-barra"><i style="width:10%"></i></div>10% lleno</div>
+<a class="loc-boton" data-cta="occ-general-norte" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" aria-label="Abonarme: Occidental General Norte, en TuBoleta">Abonarme</a>
+</li><li class="loc disponible">
+<div class="loc-nombre">Occidental General Sur</div>
+<div class="loc-precio">$929.000</div>
+<div class="loc-libres">Quedan <b>1.773</b></div>
+<div class="loc-ocupacion"><div class="loc-barra"><i style="width:46%"></i></div>46% lleno</div>
+<a class="loc-boton" data-cta="occ-general-sur" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" aria-label="Abonarme: Occidental General Sur, en TuBoleta">Abonarme</a>
+</li><li class="loc ultimas">
+<div class="loc-nombre">Occidental Platea Alta <span class="tag">Últimas sillas</span></div>
+<div class="loc-precio">$1.362.000</div>
+<div class="loc-libres">Quedan <b>45</b></div>
+<div class="loc-ocupacion"><div class="loc-barra"><i style="width:94%"></i></div>94% lleno</div>
+<a class="loc-boton" data-cta="occ-platea-alta" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" aria-label="Abonarme: Occidental Platea Alta, en TuBoleta">Abonarme</a>
+</li><li class="loc disponible">
+<div class="loc-nombre">Occidental Platea Baja</div>
+<div class="loc-precio">$1.362.000</div>
+<div class="loc-libres">Quedan <b>181</b></div>
+<div class="loc-ocupacion"><div class="loc-barra"><i style="width:85%"></i></div>85% lleno</div>
+<a class="loc-boton" data-cta="occ-platea-baja" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" aria-label="Abonarme: Occidental Platea Baja, en TuBoleta">Abonarme</a>
+</li><li class="loc ultimas">
+<div class="loc-nombre">Occidental Preferencial Norte <span class="tag">Últimas sillas</span></div>
+<div class="loc-precio">$1.362.000</div>
+<div class="loc-libres">Quedan <b>39</b></div>
+<div class="loc-ocupacion"><div class="loc-barra"><i style="width:94%"></i></div>94% lleno</div>
+<a class="loc-boton" data-cta="occ-pref-norte" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" aria-label="Abonarme: Occidental Preferencial Norte, en TuBoleta">Abonarme</a>
+</li><li class="loc agotado">
+<div class="loc-nombre">Occidental Preferencial Sur <span class="tag">Agotado</span></div>
+<div class="loc-precio">$1.362.000</div>
+<div class="loc-libres">Sin sillas</div>
+<div class="loc-ocupacion"><div class="loc-barra"><i style="width:100%"></i></div>100% lleno</div>
+<a class="loc-boton" data-cta="occ-pref-sur" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" aria-label="Ver mapa: Occidental Preferencial Sur, en TuBoleta">Ver mapa</a>
+</li></ul><h3>Oriental <small>11.426 sillas libres</small></h3><ul class="locs"><li class="loc disponible">
+<div class="loc-nombre">Oriental General Norte</div>
+<div class="loc-precio">$586.000</div>
+<div class="loc-libres">Quedan <b>5.739</b></div>
+<div class="loc-ocupacion"><div class="loc-barra"><i style="width:15%"></i></div>15% lleno</div>
+<a class="loc-boton" data-cta="ori-general-norte" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" aria-label="Abonarme: Oriental General Norte, en TuBoleta">Abonarme</a>
+</li><li class="loc disponible">
+<div class="loc-nombre">Oriental General Sur</div>
+<div class="loc-precio">$586.000</div>
+<div class="loc-libres">Quedan <b>2.216</b></div>
+<div class="loc-ocupacion"><div class="loc-barra"><i style="width:66%"></i></div>66% lleno</div>
+<a class="loc-boton" data-cta="ori-general-sur" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" aria-label="Abonarme: Oriental General Sur, en TuBoleta">Abonarme</a>
+</li><li class="loc agotado">
+<div class="loc-nombre">Oriental Preferencial Central <span class="tag">Agotado</span></div>
+<div class="loc-precio">$775.000</div>
+<div class="loc-libres">Sin sillas</div>
+<div class="loc-ocupacion"><div class="loc-barra"><i style="width:100%"></i></div>100% lleno</div>
+<a class="loc-boton" data-cta="ori-pref-central" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" aria-label="Ver mapa: Oriental Preferencial Central, en TuBoleta">Ver mapa</a>
+</li><li class="loc disponible">
+<div class="loc-nombre">Oriental Preferencial Norte</div>
+<div class="loc-precio">$775.000</div>
+<div class="loc-libres">Quedan <b>1.391</b></div>
+<div class="loc-ocupacion"><div class="loc-barra"><i style="width:19%"></i></div>19% lleno</div>
+<a class="loc-boton" data-cta="ori-pref-norte" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" aria-label="Abonarme: Oriental Preferencial Norte, en TuBoleta">Abonarme</a>
+</li><li class="loc disponible">
+<div class="loc-nombre">Oriental Preferencial Sur</div>
+<div class="loc-precio">$775.000</div>
+<div class="loc-libres">Quedan <b>1.191</b></div>
+<div class="loc-ocupacion"><div class="loc-barra"><i style="width:38%"></i></div>38% lleno</div>
+<a class="loc-boton" data-cta="ori-pref-sur" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" aria-label="Abonarme: Oriental Preferencial Sur, en TuBoleta">Abonarme</a>
+</li><li class="loc disponible">
+<div class="loc-nombre">Oriental Platea</div>
+<div class="loc-precio">$775.000</div>
+<div class="loc-libres">Quedan <b>889</b></div>
+<div class="loc-ocupacion"><div class="loc-barra"><i style="width:40%"></i></div>40% lleno</div>
+<a class="loc-boton" data-cta="ori-platea" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" aria-label="Abonarme: Oriental Platea, en TuBoleta">Abonarme</a>
+</li></ul><h3>Sur <small>1.077 sillas libres</small></h3><ul class="locs"><li class="loc disponible">
+<div class="loc-nombre">Sur Alta</div>
+<div class="loc-precio">$550.000</div>
+<div class="loc-libres">Quedan <b>1.077</b></div>
+<div class="loc-ocupacion"><div class="loc-barra"><i style="width:70%"></i></div>70% lleno</div>
+<a class="loc-boton" data-cta="sur-alta" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" aria-label="Abonarme: Sur Alta, en TuBoleta">Abonarme</a>
+</li></ul><!--/DATOS:localidades--></div>
+  <p class="note" data-vista="revisado"><!--DATOS:revisado-->Disponibilidad según el mapa de TuBoleta (revisado: 31 dic, 10:55 a. m.). La tribuna Norte no está habilitada.<!--/DATOS:revisado--></p>
 </div></section>
 
 <section id="como"><div class="wrap">
   <h2>¿Primera vez? <em>Así te abonas</em></h2>
-  <p class="sub">Tres pasos, directo en TuBoleta. El puesto queda guardado para volver con los suyos.</p>
+  <p class="sub">Tres pasos, directo en TuBoleta. El puesto queda guardado para volver con los tuyos.</p>
   <div class="steps">
-    <article class="step"><em>1</em><h3>Cree su cuenta</h3><p>Entre a TuBoleta y regístrese. Si ya tiene cuenta, inicie sesión.</p></article>
-    <article class="step"><em>2</em><h3>Elija su localidad</h3><p>Abra el <a href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">mapa de abonos</a> y escoja la zona y su ubicación.</p></article>
-    <article class="step"><em>3</em><h3>Pague en TuBoleta</h3><p>Revise la localidad y el valor total, y complete el pago allí.</p></article>
+    <article class="step"><em>1</em><h3>Crea tu cuenta</h3><p>Entra a TuBoleta y regístrate. Si ya tienes cuenta, inicia sesión.</p></article>
+    <article class="step"><em>2</em><h3>Elige tu localidad</h3><p>Abre el <a data-cta="pasos" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">mapa de abonos</a> y escoge la zona y tu ubicación.</p></article>
+    <article class="step"><em>3</em><h3>Paga en TuBoleta</h3><p>Revisa la localidad y el valor total, y completa el pago allí.</p></article>
   </div>
 </div></section>
 
@@ -359,58 +220,54 @@ footer .footer-id .creador{font-family:Fraunces,Georgia,serif;font-style:italic;
   <p class="sub">Padres que trajeron a sus hijos, hijos que hoy traen a los suyos. Banderas, tifos y bengalas: así se ha visto El Campín cuando Santa Fe juega en casa.</p>
   <div class="gallery">
     <figure class="shot big">
-      <img src="img/tribuna-once-caldas-2011.jpg" alt="Tribuna llena de hinchas de Santa Fe, con niños, en El Campín">
+      <img src="img/tribuna-once-caldas-2011-1000.jpg" srcset="img/tribuna-once-caldas-2011-500.jpg 500w, img/tribuna-once-caldas-2011-1000.jpg 1000w" sizes="(max-width: 900px) calc(100vw - 32px), 680px" width="1600" height="1200" loading="lazy" decoding="async" alt="Tribuna llena de hinchas de Santa Fe, con niños, en El Campín">
       <figcaption><b>Una tribuna llena, con los más pequeños adelante</b>Santa Fe vs Once Caldas, El Campín, 2011. Foto: Jairosilvacisf, <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a>.</figcaption>
     </figure>
     <figure class="shot side">
-      <img src="img/tifo-leon-final-femenina-2023.jpg" alt="Tifo del león y tribuna cardenal en la final de la Liga Femenina 2023">
+      <img src="img/tifo-leon-final-femenina-2023-1000.jpg" srcset="img/tifo-leon-final-femenina-2023-500.jpg 500w, img/tifo-leon-final-femenina-2023-1000.jpg 1000w" sizes="(max-width: 900px) calc(100vw - 32px), 490px" width="1920" height="923" loading="lazy" decoding="async" alt="Tifo del león y tribuna cardenal en la final de la Liga Femenina 2023">
       <figcaption><b>El león en la tribuna</b>Final Liga Femenina 2023, Santa Fe vs América. Foto: Futbolero, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>.</figcaption>
     </figure>
     <figure class="shot side">
-      <img src="img/barra-unidos-2015.jpg" alt="Barra de Santa Fe con mosaico y trapo Unidos por un mismo sentimiento">
+      <img src="img/barra-unidos-2015-1000.jpg" srcset="img/barra-unidos-2015-500.jpg 500w, img/barra-unidos-2015-1000.jpg 1000w" sizes="(max-width: 900px) calc(100vw - 32px), 490px" width="1920" height="1440" loading="lazy" decoding="async" alt="Barra de Santa Fe con mosaico y trapo Unidos por un mismo sentimiento">
       <figcaption><b>Unidos por un mismo sentimiento</b>Barra de Santa Fe ante Internacional, 2015. Foto: Darwinjvega, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>.</figcaption>
     </figure>
   </div>
   <div class="row3">
     <figure class="shot">
-      <img src="img/polvora-guardia-albirroja.jpg" alt="Hinchada de Santa Fe con bengalas y el trapo de la Guardia Albi-Roja">
+      <img src="img/polvora-guardia-albirroja.jpg" width="720" height="711" loading="lazy" decoding="async" alt="Hinchada de Santa Fe con bengalas y el trapo de la Guardia Albi-Roja">
       <figcaption><b>Bengalas y la Guardia Albi-Roja</b>El Campín, un juego del club Cardenal. Foto: Santiagorojas, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>.</figcaption>
     </figure>
     <figure class="shot">
-      <img src="img/tribuna-oriental-2015.jpg" alt="Hinchada de Santa Fe en la tribuna oriental de El Campín, con niños y familias">
+      <img src="img/tribuna-oriental-2015-1000.jpg" srcset="img/tribuna-oriental-2015-500.jpg 500w, img/tribuna-oriental-2015-1000.jpg 1000w" sizes="(max-width: 900px) calc(100vw - 32px), 490px" width="1920" height="1440" loading="lazy" decoding="async" alt="Hinchada de Santa Fe en la tribuna oriental de El Campín, con niños y familias">
       <figcaption><b>La oriental, en familia</b>Santa Fe vs Internacional, Libertadores 2015. Foto: Darwinjvega, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>.</figcaption>
     </figure>
     <figure class="shot">
-      <img src="img/bengalas-hinchada.jpg" alt="Hinchas de Santa Fe con una bengala encendida">
+      <img src="img/bengalas-hinchada.jpg" width="479" height="298" loading="lazy" decoding="async" alt="Hinchas de Santa Fe con una bengala encendida">
       <figcaption><b>La bengala entre la gente</b>Foto: Pipe26, dominio público.</figcaption>
     </figure>
   </div>
 </div></section>
 
-<section id="videos" style="background:#efe4d4"><div class="wrap">
+<section id="videos"><div class="wrap">
   <h2>Para volver a <em>sentirlo</em></h2>
   <p class="sub">El tifo, el recibimiento y la fiesta de la once. Tres videos de la hinchada, para verlos con calma y acordarse de por qué uno se abona.</p>
   <div class="videos">
     <article class="video">
-      <div class="poster">
-        <iframe src="https://www.youtube-nocookie.com/embed/rnKgG163mvE" title="Tifo de la hinchada de Santa Fe en El Campín" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-        <img src="img/video-tifo.jpg" alt="Tifo Orgullosamente bogotanos en El Campín">
+      <a class="poster" href="https://www.youtube.com/watch?v=rnKgG163mvE" target="_blank" rel="noopener" aria-label="Ver el tifo en YouTube (pestaña nueva)">
+        <img src="img/video-tifo-640.jpg" width="640" height="360" loading="lazy" decoding="async" alt="">
         <span class="play" aria-hidden="true"></span>
-        <a class="hit" href="https://www.youtube.com/watch?v=rnKgG163mvE" aria-label="Ver el tifo en YouTube"></a>
-      </div>
+      </a>
       <div class="vbody">
         <h3>El tifo en El Campín</h3>
         <p>La hinchada engalana el estadio con un impresionante tifo.</p>
-        <p class="ch">Win Sports · YouTube</p>
+        <p class="ch">Win Sports · Se abre en YouTube</p>
       </div>
     </article>
     <article class="video">
-      <div class="poster">
-        <iframe src="https://www.youtube-nocookie.com/embed/tyevBXPn52c" title="Recibimiento de la afición de Santa Fe" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-        <img src="img/video-recibimiento.jpg" alt="Familias e hinchas de Santa Fe en el recibimiento">
+      <a class="poster" data-video="tyevBXPn52c" data-titulo="Recibimiento de la afición de Santa Fe" href="https://www.youtube.com/watch?v=tyevBXPn52c" aria-label="Ver el recibimiento">
+        <img src="img/video-recibimiento-640.jpg" width="640" height="360" loading="lazy" decoding="async" alt="">
         <span class="play" aria-hidden="true"></span>
-        <a class="hit" href="https://www.youtube.com/watch?v=tyevBXPn52c" aria-label="Ver el recibimiento en YouTube"></a>
-      </div>
+      </a>
       <div class="vbody">
         <h3>El recibimiento de la afición</h3>
         <p>La llegada a El Campín antes de la final de la Liga 2026-II, con familias en la tribuna.</p>
@@ -418,12 +275,10 @@ footer .footer-id .creador{font-family:Fraunces,Georgia,serif;font-style:italic;
       </div>
     </article>
     <article class="video">
-      <div class="poster">
-        <iframe src="https://www.youtube-nocookie.com/embed/KcSr9HQ1jYg" title="Celebración de los hinchas de Santa Fe por la estrella 11" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-        <img src="img/video-celebracion.jpg" alt="Hinchas de Santa Fe celebrando la estrella número 11">
+      <a class="poster" data-video="KcSr9HQ1jYg" data-titulo="Celebración de los hinchas de Santa Fe por la estrella 11" href="https://www.youtube.com/watch?v=KcSr9HQ1jYg" aria-label="Ver la celebración">
+        <img src="img/video-celebracion-640.jpg" width="640" height="360" loading="lazy" decoding="async" alt="">
         <span class="play" aria-hidden="true"></span>
-        <a class="hit" href="https://www.youtube.com/watch?v=KcSr9HQ1jYg" aria-label="Ver la celebración en YouTube"></a>
-      </div>
+      </a>
       <div class="vbody">
         <h3>La fiesta de la estrella 11</h3>
         <p>Así celebraron los hinchas el título del 16 de diciembre de 2026.</p>
@@ -445,24 +300,38 @@ footer .footer-id .creador{font-family:Fraunces,Georgia,serif;font-style:italic;
 </div></section>
 
 <section class="credits" id="creditos"><div class="wrap">
-  <h2>Créditos</h2>
-  <p>Creador: <a href="https://x.com/ADNCardenal" target="_blank" rel="noopener noreferrer">@ADNCardenal</a> · Desarrollador secundario: <a href="https://x.com/InfoCardenal10" target="_blank" rel="noopener noreferrer">@InfoCardenal10</a></p>
-  <h3>Fotos y escudo</h3>
+  <h2>Créditos de fotos y videos</h2>
   <ol>
+    <li>Video de la portada. <a href="https://x.com/SantiagoBalcero" target="_blank" rel="noopener noreferrer">@SantiagoBalcero</a>. Banderas y humo en la tribuna.</li>
     <li><a href="https://commons.wikimedia.org/wiki/File:Santa_Fe_vs._Internacional._Copa_Libertadores_2015_(5).jpg">Santa Fe vs. Internacional. Copa Libertadores 2015 (5)</a>. Darwinjvega. CC BY-SA 4.0. Hinchada de la tribuna oriental, El Campín.</li>
     <li><a href="https://commons.wikimedia.org/wiki/File:Santa_Fe_vs_Once_Caldas_-_Semifinales_Torneo_Finalizaci%C3%B3n_2011.jpg">Santa Fe vs Once Caldas, semifinales 2011</a>. Jairosilvacisf. CC BY-SA 3.0. Tribuna llena en El Campín.</li>
     <li><a href="https://commons.wikimedia.org/wiki/File:Santa_Fe_vs_Am%C3%A9rica_Final_Liga_Femenina_2023.jpg">Santa Fe vs América, final Liga Femenina 2023</a>. Futbolero. CC BY-SA 4.0. Tifo del león y tribuna cardenal.</li>
     <li><a href="https://commons.wikimedia.org/wiki/File:Santa_Fe_vs._Internacional._Copa_Libertadores_2015_(4).jpg">Santa Fe vs. Internacional. Copa Libertadores 2015 (4)</a>. Darwinjvega. CC BY-SA 4.0. Barra brava de Santa Fe.</li>
     <li><a href="https://commons.wikimedia.org/wiki/File:Hinchada_Santafere%C3%B1a.jpg">Hinchada Santafereña</a>. Santiagorojas. CC BY-SA 4.0. El Campín, bengalas y trapo de la Guardia Albi-Roja.</li>
-    <li><a href="https://commons.wikimedia.org/wiki/File:LA_GUARDIA_ALBI_ROJA_SUR.jpg">LA GUARDIA ALBI ROJA SUR</a>. Santiagoito. CC BY-SA 4.0. Tifo de la Guardia Albi-Roja.</li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:LA_GUARDIA_ALBI_ROJA_SUR.jpg">LA GUARDIA ALBI ROJA SUR</a>. Santiagoito. CC BY-SA 4.0. Tifo de la Guardia Albi-Roja, en la imagen que aparece al compartir el sitio.</li>
     <li><a href="https://commons.wikimedia.org/wiki/File:Hichadasantafe.jpg">Hichadasantafe</a>. Pipe26. Dominio público. Hinchada con bengala.</li>
   </ol>
-<p class="note">Escudo: marca de Independiente Santa Fe, usado por hinchas sin fines comerciales. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Independiente_Santa_Fe_logo.svg">Wikimedia Commons</a>. Dominio público por ser un logo sencillo (PD-textlogo); la marca sigue siendo del club.</p>
-  <p class="note">Los videos son de YouTube y se reproducen en el canal de cada medio: Win Sports, Gol Caracol y CityTv. Las miniaturas son las publicadas por YouTube.</p>
+  <p class="note">Algunas fotos se muestran en versiones de menor tamaño.</p>
+  <p class="note">Escudo: marca de Independiente Santa Fe, usado por hinchas sin fines comerciales. Fuente: <a href="https://commons.wikimedia.org/wiki/File:Independiente_Santa_Fe_logo.svg">Wikimedia Commons</a>. Dominio público por ser un logo sencillo (PD-textlogo); la marca sigue siendo del club.</p>
+  <p class="note">Los videos de la sección «Para volver a sentirlo» son de YouTube y solo se cargan cuando los abres. Son de los canales de cada medio: Win Sports, Gol Caracol y CityTv. Las miniaturas son las publicadas por YouTube.</p>
 </div></section>
 
-<footer><div class="wrap"><div class="footer-id"><img src="img/escudo-santa-fe.svg" width="58" height="74" alt="Escudo de Independiente Santa Fe" loading="lazy"><div><p class="creador">Hecho con amor por <a href="https://x.com/ADNCardenal" target="_blank" rel="noopener noreferrer">@ADNCardenal</a></p><p class="creador-sec">Desarrollo secundario: <a href="https://x.com/InfoCardenal10" target="_blank" rel="noopener noreferrer">@InfoCardenal10</a></p><p>Sitio hecho por hinchas. No es la página oficial de Independiente Santa Fe.</p></div></div><a class="btn" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572" style="font-size:20px;box-shadow:5px 5px 0 #b5122b">Abonarme</a></div><div class="wrap footer-aviso"><div><p class="aviso-titulo">Antes de abonarte</p><p class="aviso-texto"><strong>Solo te abonas en TuBoleta, el canal oficial de Santa Fe.</strong> Aquí nunca te vamos a pedir pagos, transferencias ni datos por WhatsApp. Si alguien te manda otro link, desconfía.</p></div></div></footer>
-<div class="mbar"><div class="mbar-info"><span>Aprox. 8.353 de 25.000 abonados</span><span class="mbar-cuenta">Próxima actualización en <b data-cuenta>00:00:00</b></span></div><a href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></div>
-<script src="js/app.js"></script>
+</main>
+
+<footer><div class="wrap">
+  <div class="pie-marca">
+    <img src="img/escudo-santa-fe.svg" width="58" height="74" alt="" loading="lazy">
+    <div><p class="pie-nombre">Manada <em>Unida</em></p><p class="pie-cierre">Nos vemos en El Campín.</p></div>
+    <a class="btn" data-cta="pie" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a>
+  </div>
+  <div class="pie-creditos">
+    <p>Sitio hecho por hinchas. No es la página oficial de Independiente Santa Fe.</p>
+    <p>Hecho con amor por <a href="https://x.com/ADNCardenal" target="_blank" rel="noopener noreferrer">@ADNCardenal</a></p>
+    <p>Desarrollo secundario: <a href="https://x.com/InfoCardenal10" target="_blank" rel="noopener noreferrer">@InfoCardenal10</a></p>
+    <p>Rediseño: <a href="https://x.com/SantiagoBalcero" target="_blank" rel="noopener noreferrer">@SantiagoBalcero</a></p>
+  </div>
+</div></footer>
+<div class="mbar" data-oculta><div class="mbar-info" data-vista="barra"><!--DATOS:barra--><span>Aprox. 8.353 de 25.000 abonados</span><small>Etapa I: hasta el 31 de diciembre</small><!--/DATOS:barra--></div><a data-cta="barra" href="https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572">Abonarme</a></div>
+<script type="module" src="js/app.js"></script>
 </body>
 </html>
