@@ -42,13 +42,16 @@ function precios({ etapa }, ahora) {
     : `Precios para abonados nuevos en TuBoleta. Los precios especiales de la ${esc(etapa.nombre)} van hasta el ${textoDia(etapa.ultimoDia)}.`;
 }
 
+function cadaHora(t) { return t.length > 3 && t.every((h, i) => i === 0 || h === t[i - 1] + 1); }
+function hora12(h) { return `${h % 12 || 12}:00 ${h < 12 ? 'a. m.' : 'p. m.'}`; }
+
 function explicacion({ oficial, turnos, comoContamos }) {
   const horas = turnos.map((h) => `${h}:00`);
   const texto = comoContamos
     ? esc(comoContamos)
     : `Partimos de la última cifra oficial de Santa Fe (${miles(oficial.abonados)}, del ${textoDia(oficial.fecha)}) y le sumamos las sillas que se van vendiendo en el mapa de TuBoleta. Para las horas en que no pudimos revisar el mapa, sumamos un estimado según el ritmo de ventas. Por eso el número es aproximado. Cuando Santa Fe publica su cifra oficial, la ponemos tal cual. La meta la fijó el presidente Eduardo Méndez.`;
   return `<p>${texto}</p>
-<p>Contamos todos los días a las ${horas.slice(0, -1).join(', ')} y ${horas.at(-1)}, hora de Bogotá. A veces tardamos unos minuticos en subir la cifra. ¡Gracias por la paciencia!</p>`;
+<p>${cadaHora(turnos) ? `Hoy contamos cada hora, de ${hora12(turnos[0])} a ${hora12(turnos.at(-1))}, hora de Bogotá.` : `Contamos todos los días a las ${horas.slice(0, -1).join(', ')} y ${horas.at(-1)}, hora de Bogotá.`} A veces tardamos unos minuticos en subir la cifra. ¡Gracias por la paciencia!</p>`;
 }
 
 function fila(l, enlace, conPrecio) {
