@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-31T13:54:17-05:00",
-  "abonados": 9730,
+  "actualizado": "2026-12-31T13:54:00-05:00",
+  "abonados": 9829,
   "aproximado": true,
   "meta": 25000,
   "oficial": {
@@ -26,7 +26,7 @@
   },
   "enlace": "https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572",
   "mapaRevisado": "2026-12-31T13:54:17-05:00",
-  "comoContamos": "Partimos de la última cifra oficial de Santa Fe (9.441, publicada el 31 de diciembre a las 11:39 a. m.) y le sumamos las sillas que se van vendiendo en el mapa de TuBoleta. Cuando mostramos la cifra oficial tal cual, el número es exacto; cuando le sumamos ventas del mapa, lo marcamos como aproximado. La meta la fijó el presidente Eduardo Méndez.",
+  "comoContamos": "Partimos de la última cifra oficial de Santa Fe (9.441, publicada el 31 de diciembre a las 11:39 a. m.) y le sumamos las sillas que se van vendiendo en el mapa de TuBoleta. Las renovaciones de abonados antiguos no se ven en el mapa porque esas sillas ya estaban apartadas, así que sumamos un estimado de renovaciones según el ritmo entre los dos últimos reportes oficiales. Por eso el número es aproximado. Cuando Santa Fe publica su cifra oficial, la ponemos tal cual y recalculamos. La meta la fijó el presidente Eduardo Méndez.",
   "localidades": [
     {"id": "occ-general-norte", "tribuna": "occidental", "nombre": "Occidental General Norte", "precio": 929000, "libres": 2769, "lleno": 11},
     {"id": "occ-general-sur", "tribuna": "occidental", "nombre": "Occidental General Sur", "precio": 929000, "libres": 1733, "lleno": 48},
