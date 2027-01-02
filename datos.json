@@ -1,6 +1,6 @@
 {
-  "actualizado": "2027-01-01T21:29:10-05:00",
-  "abonados": 11939,
+  "actualizado": "2027-01-02T09:09:25-05:00",
+  "abonados": 12065,
   "aproximado": true,
   "meta": 25000,
   "oficial": {
@@ -20,21 +20,21 @@
     "ultimoDia": "2026-12-31"
   },
   "enlace": "https://santafe.checkout.tuboleta.com/selection/subscription?productId=10230669817572",
-  "mapaRevisado": "2027-01-01T20:58:00-05:00",
+  "mapaRevisado": "2027-01-02T08:58:00-05:00",
   "comoContamos": "Partimos del último anuncio oficial de Santa Fe (11.856 abonados, el 1 de enero a las 2:18 p. m.) y le sumamos las sillas que se van vendiendo en el mapa de TuBoleta. Las renovaciones de abonados antiguos no se ven en el mapa porque esas sillas ya estaban apartadas, así que sumamos un estimado moderado de 10 renovaciones por hora. Por eso el número es aproximado. Cuando Santa Fe publica su cifra oficial, la ponemos tal cual y recalculamos. La meta la fijó el presidente Eduardo Méndez.",
   "localidades": [
     {"id": "occ-general-norte", "tribuna": "occidental", "nombre": "Occidental General Norte", "precio": 929000, "libres": 2721, "lleno": 12},
-    {"id": "occ-general-sur", "tribuna": "occidental", "nombre": "Occidental General Sur", "precio": 929000, "libres": 1665, "lleno": 50},
+    {"id": "occ-general-sur", "tribuna": "occidental", "nombre": "Occidental General Sur", "precio": 929000, "libres": 1661, "lleno": 50},
     {"id": "occ-platea-alta", "tribuna": "occidental", "nombre": "Occidental Platea Alta", "precio": 1362000, "libres": 11, "lleno": 99},
-    {"id": "occ-platea-baja", "tribuna": "occidental", "nombre": "Occidental Platea Baja", "precio": 1362000, "libres": 146, "lleno": 88},
-    {"id": "occ-pref-norte", "tribuna": "occidental", "nombre": "Occidental Preferencial Norte", "precio": 1362000, "libres": 33, "lleno": 95},
+    {"id": "occ-platea-baja", "tribuna": "occidental", "nombre": "Occidental Platea Baja", "precio": 1362000, "libres": 144, "lleno": 88},
+    {"id": "occ-pref-norte", "tribuna": "occidental", "nombre": "Occidental Preferencial Norte", "precio": 1362000, "libres": 34, "lleno": 95},
     {"id": "occ-pref-sur", "tribuna": "occidental", "nombre": "Occidental Preferencial Sur", "precio": 1362000, "libres": 0, "lleno": 100},
     {"id": "ori-general-norte", "tribuna": "oriental", "nombre": "Oriental General Norte", "precio": 586000, "libres": 5542, "lleno": 18},
-    {"id": "ori-general-sur", "tribuna": "oriental", "nombre": "Oriental General Sur", "precio": 586000, "libres": 1429, "lleno": 78},
+    {"id": "ori-general-sur", "tribuna": "oriental", "nombre": "Oriental General Sur", "precio": 586000, "libres": 1426, "lleno": 78},
     {"id": "ori-pref-central", "tribuna": "oriental", "nombre": "Oriental Preferencial Central", "precio": 775000, "libres": 0, "lleno": 100},
     {"id": "ori-pref-norte", "tribuna": "oriental", "nombre": "Oriental Preferencial Norte", "precio": 775000, "libres": 1335, "lleno": 22},
     {"id": "ori-pref-sur", "tribuna": "oriental", "nombre": "Oriental Preferencial Sur", "precio": 775000, "libres": 1118, "lleno": 42},
     {"id": "ori-platea", "tribuna": "oriental", "nombre": "Oriental Platea", "precio": 775000, "libres": 815, "lleno": 45},
-    {"id": "sur-alta", "tribuna": "sur", "nombre": "Sur Alta", "precio": 550000, "libres": 911, "lleno": 75}
+    {"id": "sur-alta", "tribuna": "sur", "nombre": "Sur Alta", "precio": 550000, "libres": 910, "lleno": 75}
   ]
 }
